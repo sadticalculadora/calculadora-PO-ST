@@ -337,25 +337,25 @@
     "name": "RM - Hidro-RM (Colangio, Uro, Mielo, Sialo)",
     "category": "rmtc",
     "particular": {
-      "normal": 2085.0,
-      "especial": 2085.0
+      "normal": 1623.0,
+      "especial": 1623.0
     },
     "particular_segundo": {
-      "normal": 1668.0,
-      "especial": 1668.0
+      "normal": 1298.4,
+      "especial": 1298.4
     },
     "partconv": {
-      "normal": 1876.5,
-      "especial": 1876.5
+      "normal": 1460.7,
+      "especial": 1460.7
     },
     "partconv_segundo": {
-      "normal": 1501.2,
-      "especial": 1501.2
+      "normal": 1168.56,
+      "especial": 1168.56
     },
     "hasEspecial": false,
     "onlyEspecial": false,
-    "incluiContraste": false,
-    "composicao": "PACOTE EXCLUSIVO PARA O REGIME DE ATENDIMENTO INTERNADO. INCLUI: Honorário médico, materiais, medicamentos, serviços de enfermagem, taxa de sala e contraste. EXCLUSO: Diárias, OPME, medicamentos especiais e de uso contínuo e pessoal do paciente, honorários médicos não pertinentes ao procedimento e itens não mencionados nas inclusões. Atenção: quando necessário contraste em mais de um procedimento, cobrar o procedimento de maior valor como pacote e os demais como conta aberta.",
+    "incluiContraste": true,
+    "composicao": "INCLUI: Honorário médico, materiais, medicamentos, serviços de enfermagem, taxa de sala e contraste (incluso no pacote). EXCLUSO: Diárias, OPME, medicamentos especiais e de uso contínuo e pessoal do paciente, honorários médicos não pertinentes ao procedimento e itens não mencionados nas inclusões. Atenção: quando necessário contraste em mais de um procedimento, cobrar o procedimento de maior valor como pacote e os demais como conta aberta.",
     "codeTuss": [
       "41101359"
     ]
